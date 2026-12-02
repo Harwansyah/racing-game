@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BALAP JALANAN — Sirkuit Jalanan Indonesia</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #10151c;
+    height: 100%;
+    font-family: sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    overflow: hidden;
+  }
+  body.shot #help { display: none; }
+  #wrap {
+    width: 1280px;
+    max-width: 100vw;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #4d8a3f;
+    border-radius: 6px;
+  }
+  #help {
+    color: #9aa4ad;
+    font-size: 14px;
+    text-align: center;
+  }
+  #help b { color: #e8e8e8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<p id="help"><b>↑/W</b> gas &nbsp; <b>↓/S</b> rem &nbsp; <b>← →/A D</b> belok &nbsp; <b>SPASI</b> nitro &nbsp; <b>P</b> jeda &nbsp; <b>M</b> suara &nbsp; klik untuk mulai</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
